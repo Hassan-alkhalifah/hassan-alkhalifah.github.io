@@ -1,0 +1,95 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "openToWork": "Open to Work",
+    "downloadCV": "Download CV",
+    "switchLang": "Switch to Arabic",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "eyebrow": "Full-Stack Developer & Software Engineer",
+    "headline": "Full-Stack Developer & Software Engineer — building AI-powered web and mobile products.",
+    "location": "Al Khobar / Dammam · Saudi Arabia",
+    "viewProjects": "View Projects",
+    "downloadCV": "Download CV",
+    "scrollHint": "Scroll to explore"
+  },
+  "about": {
+    "eyebrow": "About",
+    "heading": "I build software that ships.",
+    "p1": "I'm Hassan — a full-stack developer and software engineer from the Eastern Province of Saudi Arabia. I build production web platforms and mobile apps end to end, from the database schema to the last pixel of the interface.",
+    "p2": "My work spans two worlds: real business software — like ToolHive, a B2B industrial marketplace I designed, built, and deployed on my own — and applied AI, where I've trained YOLO and CNN models for computer-vision systems that run in the real world.",
+    "p3": "I'm finishing my BSc in Computer Science at King Faisal University in 2026, and I'm open to full-stack and software-engineering roles where I can own hard problems and ship.",
+    "stats": {
+      "projects": { "value": "5+", "label": "Shipped projects" },
+      "platform": { "value": "1", "label": "Live production platform" },
+      "languages": { "value": "2", "label": "Languages" },
+      "graduate": { "value": "2026", "label": "CS graduate" }
+    }
+  },
+  "skills": {
+    "eyebrow": "Skills",
+    "heading": "The stack I build with",
+    "subheading": "Tools and domains I work in day to day, grouped by area."
+  },
+  "projects": {
+    "eyebrow": "Work",
+    "heading": "Selected projects",
+    "subheading": "Five things I designed, built, or trained end to end.",
+    "featured": "Featured",
+    "role": "Role",
+    "viewLive": "View live",
+    "viewCode": "View code",
+    "codeOnRequest": "Code on request"
+  },
+  "timeline": {
+    "eyebrow": "Path",
+    "heading": "Experience & education",
+    "education": "Education",
+    "experience": "Experience"
+  },
+  "certs": {
+    "eyebrow": "Credentials",
+    "heading": "Certifications & languages",
+    "certifications": "Certifications",
+    "languages": "Languages"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "heading": "Let's build something.",
+    "subheading": "Open to full-stack and software-engineering roles. The fastest way to reach me is email.",
+    "copyEmail": "Copy email",
+    "copied": "Copied to clipboard",
+    "emailAria": "Copy email address to clipboard",
+    "downloadCV": "Download CV",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  },
+  "footer": {
+    "tagline": "Designed & built by Hassan Alkhalifah.",
+    "rights": "All rights reserved.",
+    "backToTop": "Back to top"
+  },
+  "quality": {
+    "label": "Quality",
+    "aria": "Graphics quality",
+    "auto": "Auto",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low",
+    "static": "Static"
+  },
+  "preloader": {
+    "loading": "Loading",
+    "enter": "Entering"
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "decorativeCanvas": "Decorative background animation"
+  }
+}

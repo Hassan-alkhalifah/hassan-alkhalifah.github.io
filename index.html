@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#05060A" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://hassan-alkhalifah.github.io/" />
+
+    <title>Hassan Alkhalifah — Full-Stack Developer &amp; Software Engineer</title>
+    <meta
+      name="description"
+      content="Hassan Alkhalifah — Full-Stack Developer & Software Engineer based in the Eastern Province, Saudi Arabia. Building AI-powered web and mobile products with Laravel, React, and computer vision."
+    />
+    <meta name="author" content="Hassan Alkhalifah" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Hassan Alkhalifah" />
+    <meta property="og:title" content="Hassan Alkhalifah — Full-Stack Developer & Software Engineer" />
+    <meta
+      property="og:description"
+      content="Building AI-powered web and mobile products. Laravel · React · Computer Vision. Based in Al Khobar / Dammam, Saudi Arabia."
+    />
+    <meta property="og:url" content="https://hassan-alkhalifah.github.io/" />
+    <meta property="og:image" content="https://hassan-alkhalifah.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_SA" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hassan Alkhalifah — Full-Stack Developer & Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Building AI-powered web and mobile products. Laravel · React · Computer Vision."
+    />
+    <meta name="twitter:image" content="https://hassan-alkhalifah.github.io/og-image.png" />
+
+    <!-- JSON-LD: Person schema (name, title, alma mater, email, sameAs) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Hassan Alkhalifah",
+        "alternateName": "حسن الخليفة",
+        "jobTitle": "Full-Stack Developer & Software Engineer",
+        "email": "mailto:hsn.alkhalifah@gmail.com",
+        "url": "https://hassan-alkhalifah.github.io",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "King Faisal University"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Al Khobar / Dammam",
+          "addressRegion": "Eastern Province",
+          "addressCountry": "SA"
+        },
+        "knowsLanguage": ["ar", "en"],
+        "sameAs": [
+          "https://www.linkedin.com/in/hassan-alkhalifah",
+          "https://github.com/hassan-alkhalifah"
+        ]
+      }
+    </script>
+
+    <!-- Critical inline styles: paint the void background immediately and show a
+         lightweight loader before the JS bundle parses, so there is no white
+         flash of unstyled content. React's <Preloader/> replaces this. -->
+    <style>
+      html {
+        background: #05060a;
+      }
+      #initial-loader {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background: #05060a;
+        z-index: 9999;
+        transition: opacity 0.4s ease;
+      }
+      #initial-loader.hidden {
+        opacity: 0;
+        pointer-events: none;
+      }
+      #initial-loader .dot {
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: #00e5ff;
+        box-shadow: 0 0 24px #00e5ff;
+        animation: il-pulse 1.4s ease-in-out infinite;
+      }
+      @keyframes il-pulse {
+        0%,
+        100% {
+          transform: scale(1);
+          opacity: 1;
+        }
+        50% {
+          transform: scale(0.6);
+          opacity: 0.4;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #initial-loader .dot {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="initial-loader" aria-hidden="true"><span class="dot"></span></div>
+    <noscript>
+      <div style="color: #e9edf7; font-family: sans-serif; padding: 2rem; text-align: center">
+        This portfolio uses JavaScript for its 3D experience. Please enable JavaScript to view it.
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

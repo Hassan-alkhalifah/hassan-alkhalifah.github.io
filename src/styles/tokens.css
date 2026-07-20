@@ -1,0 +1,67 @@
+/*
+ * DESIGN TOKENS — single source of truth for the visual identity.
+ * To recolor the whole site, edit the values in this block only. Tailwind's
+ * theme (tailwind.config.js) references these variables, so utilities like
+ * `text-accent` / `bg-panel` follow automatically.
+ */
+:root {
+  /* ---- Core palette (from the brief, verbatim) ---- */
+  --bg-void: #05060a; /* page background */
+  --bg-panel: #0b0e16; /* cards, panels */
+  --bg-elevated: #121726; /* raised surfaces */
+  --stroke: #1e2536; /* hairline borders */
+  --text-primary: #e9edf7;
+  --text-muted: #8a94ad;
+  --accent: #00e5ff; /* electric cyan — primary accent */
+  --accent-2: #7c5cff; /* violet — secondary accent */
+  --accent-3: #ff2e97; /* magenta — sparingly: hover / alert */
+  --success: #22e39b; /* "Open to Work" dot */
+
+  /* ---- Signature gradient (name wordmark, section rules, button borders) ---- */
+  --gradient-signature: linear-gradient(
+    120deg,
+    var(--accent),
+    var(--accent-2) 55%,
+    var(--accent-3)
+  );
+
+  /* ---- Font stacks (families are loaded via @fontsource in src/main.tsx) ----
+   * Space Grotesk = Latin display, Inter = Latin body,
+   * IBM Plex Sans Arabic (→ Tajawal) = Arabic. The Arabic face also carries
+   * Latin glyphs, so technical terms (React, Laravel) stay in Latin script
+   * inside Arabic sentences with no special handling. */
+  --font-display: 'Space Grotesk', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-body: 'Inter', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-arabic: 'IBM Plex Sans Arabic', 'Tajawal', system-ui, sans-serif;
+
+  /* ---- Glass panels ---- */
+  --glass-blur: 14px;
+  --glass-bg: color-mix(in srgb, var(--bg-panel) 68%, transparent);
+  --glass-stroke: color-mix(in srgb, var(--text-primary) 8%, transparent);
+
+  /* ---- Rhythm ---- */
+  --leading-body: 1.6;
+  --leading-arabic: 1.9;
+  --max-content: 1200px;
+  --nav-height: 72px;
+  --section-pad: clamp(4rem, 10vh, 9rem);
+
+  /* ---- Layering ---- */
+  --z-canvas: 0;
+  --z-parallax-back: 2;
+  --z-parallax-mid: 4;
+  --z-content: 10;
+  --z-nav: 50;
+  --z-cursor: 90;
+  --z-preloader: 100;
+}
+
+/*
+ * Arabic / RTL: swap both display and body to the Arabic stack and open up the
+ * line-height for legibility (brief: 1.9). Applied whenever <html dir="rtl">.
+ */
+:root[dir='rtl'] {
+  --font-display: var(--font-arabic);
+  --font-body: var(--font-arabic);
+  --leading-body: var(--leading-arabic);
+}
